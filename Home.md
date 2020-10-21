@@ -1,5 +1,7 @@
 Welcome to the Live-stream-server-portable-Windows-Nginx-RTMP-HLS-Dash wiki!
 
+Watch the Youtube video I made to accompany this setup: https://www.youtube.com/watch?v=a9qTHTtI9Oc
+
 Before you start, please find out if you are running a program on your PC that is using port 80 (a webserver). If you do, disable it, or else Nginx will have a conflict with that program since only one process can use a port.
 
 Let’s download the latest release from the github first: github.com/ustoopia/Live-stream-server-portable-Windows-Nginx-RTMP-HLS-Dash/releases. Unzip the contents of the zip file anywhere you prefer. In the example video I choose C:\livestream.
